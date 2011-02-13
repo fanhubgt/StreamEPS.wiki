@@ -2,7 +2,12 @@
 ## Average 
      This is an event average aggregation function for a stream on unbound data from an event processing network.
      Sample Code:
-  ```java
+  ```Java
+    public class AggregationTest extends TestCase {
+
+    public AggregationTest(String testName) {
+        super(testName);
+    }
     public void testDAggregation() {
         String[] value = {"23", "10", "5", "45", "23", "15", "6", "5", "5"};
         DistinctConcatAggregation aggregation = new DistinctConcatAggregation();
@@ -12,4 +17,5 @@
         }
         assertEquals("[23,10,5,45,15,6]", aggregation.getValue());
     }
+}
 ```
