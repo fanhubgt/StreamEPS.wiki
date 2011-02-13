@@ -1,0 +1,11 @@
+# Aggregation
+## Average 
+     This is an event average aggregation function for a stream on unbound data from an event processing network.
+     Sample Code:
+  ``java
+    String[] value = {"23", "10", "5", "45", "23", "15", "6", "5", "5"};
+        DistinctConcatAggregation aggregation = new DistinctConcatAggregation();
+        StringAggregateSetValue agg = new StringAggregateSetValue();
+        for (String v : value) {
+            aggregation.process(agg, v);
+        }
