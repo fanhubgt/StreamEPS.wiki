@@ -9,4 +9,4 @@ This is an open source event stream processing system based on [s4.io](http://s4
  * spatial-based grouping (e.g. fixed location, entity distance location and event distance location) will be supported.
  * event filtering, enrichment, projection and translation will be supported.
 ## Getting Started
-* Running test examples [[test_page]]
+* Running [[test]] examples.
