@@ -2,7 +2,7 @@
 ## Average 
      This is an event average aggregation function for a stream on unbound data from an event processing network.
      Sample Code:
- ```java
+```java
    public class AvgPatternTest extends TestCase {
     
     public AvgPatternTest(String testName) {
@@ -25,7 +25,7 @@
         }   
     }
 }
- ```
+```
 ## Distinct Concatenation 
 ```java
  public class AggregationTest extends TestCase {
