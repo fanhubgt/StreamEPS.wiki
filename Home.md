@@ -10,6 +10,7 @@ This is an open source event stream processing system based on [s4.io](http://s4
  * event filtering, enrichment, projection and translation will be supported.
 ## Contents
 * [[Overview]]
+* [[Contributors]]
 * [[System Requirement]]
 * [[Quickstart]]
 * Running [[test]] examples.
