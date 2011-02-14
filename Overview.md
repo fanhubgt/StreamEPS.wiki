@@ -1,5 +1,5 @@
 ## What is Event Processing System?
-TBC
+It is a software system that performs operation on events primarily using event notification and subscription. In this context, a part is anything containing code, such as a module of functions, an object, or a component made up by classes and objects. Notifications are basically signals sent from one part to another, in response to an event. 
 ## What are the merits of EPS?
 1. It is easier to build, test and maintain.
 2. It reduces the overall complexity of the system.
