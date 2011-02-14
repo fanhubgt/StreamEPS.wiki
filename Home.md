@@ -15,6 +15,7 @@ This is an open source event stream processing system based on [s4.io](http://s4
 * [[Quickstart]]
 * [Downloads](https://github.com/fanhubgt/StreamEPS/archives/master)
 * Running [[test]] examples.
+* [[Tutorials]]
 * [[Reference Reading]]
 * [[Version Control]]
 * [[Glossary]]
