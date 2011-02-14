@@ -3,9 +3,9 @@
      This is an event average aggregation function for a stream on unbound data from an event processing network.
      Sample Code:
 ```java
-   public class AvgPatternTest extends TestCase {
+   public class AvgAggTest extends TestCase {
     
-    public AvgPatternTest(String testName) {
+    public AvgAggTest(String testName) {
         super(testName);
     }
     public void testAvgAgg() {
