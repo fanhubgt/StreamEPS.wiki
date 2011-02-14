@@ -13,7 +13,7 @@ This is an open source event stream processing system based on [s4.io](http://s4
 * [[Contributors]]
 * [[System Requirement]]
 * [[Quickstart]]
-* Running [[main]] examples.
+* Running [[test]] examples.
 * [[Reference Reading]]
 * [[Version Control]]
 * [[Glossary]]
