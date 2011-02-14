@@ -13,7 +13,7 @@ This is an open source event stream processing system based on [s4.io](http://s4
 * [[Contributors]]
 * [[System Requirement]]
 * [[Quickstart]]
-* [Download](https://github.com/fanhubgt/StreamEPS/archives/master)
+* [Downloads](https://github.com/fanhubgt/StreamEPS/archives/master)
 * Running [[test]] examples.
 * [[Reference Reading]]
 * [[Version Control]]
