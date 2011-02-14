@@ -1,4 +1,4 @@
-## Pattern Matching for Average.
+## Average.
 ```java
 public class AvgPatternTest extends TestCase {
 
