@@ -6,3 +6,5 @@ Event processing is computing that performs operations on events. Common event p
 EPN comprises event processing agents, event producer and event consumers which is linked by channels.
 ### EPA - Event Processing Agent
 Event processing agent is made up of three logical functions including filtering, matching and derivation.
+### FL - Feature List
+It is a list of features to be supported by the stream EPS.
