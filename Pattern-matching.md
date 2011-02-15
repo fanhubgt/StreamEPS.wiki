@@ -1,6 +1,7 @@
 **Average.**
 
 ```java
+
 public class AvgPatternTest extends TestCase {
 
     public AvgPatternTest(String testName) {
