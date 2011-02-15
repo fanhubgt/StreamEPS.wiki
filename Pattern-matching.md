@@ -12,12 +12,12 @@ public class AvgPatternTest extends TestCase {
         averagePE.setDispatcher(new Dispatcher());
         averagePE.getMatchListeners().add(new TestPatternMatchListener());                         
         PatternParameter pp = new PatternParameter("value", ">=", 6.0);              
-        averagePE.getParameters().add(pp);
+        averagePE.getParameters().add(pp);                                           
         for (int i = 0; i < 50; i++) {                                          
-            TestEvent event = new TestEvent("E" + i, (double) i);
+            TestEvent event = new TestEvent("E" + i, (double) i);                   
             averagePE.processEvent(event);
             if (i % 5 == 0) {
-                averagePE.output();
+                averagePE.output();                                              
             }
         }
     }
