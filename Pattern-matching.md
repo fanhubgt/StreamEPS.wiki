@@ -1,13 +1,13 @@
 **Average.**
 
 ```java
-public class AvgPatternTest extends TestCase {
+public class AvgPatternTest extends TestCase {                                 
 
     public AvgPatternTest(String testName) {
         super(testName);
     }
 
-    public void testThresholdAvgPE() {                                                 
+    public void testThresholdAvgPE() {
         ThresholdAveragePE averagePE = new ThresholdAveragePE();
         averagePE.setDispatcher(new Dispatcher());
         averagePE.getMatchListeners().add(new TestPatternMatchListener());
