@@ -1,4 +1,4 @@
-## Average.
+**Average.**
 ```java
 public class AvgPatternTest extends TestCase {
 
