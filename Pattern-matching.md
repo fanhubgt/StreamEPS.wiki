@@ -10,12 +10,12 @@ public class AvgPatternTest extends TestCase {
     public void testThresholdAvgPE() {                                       
         ThresholdAveragePE averagePE = new ThresholdAveragePE();
         averagePE.setDispatcher(new Dispatcher());
-        averagePE.getMatchListeners().add(new TestPatternMatchListener());                         
-        PatternParameter pp = new PatternParameter("value", ">=", 6.0);              
+        averagePE.getMatchListeners().add(new TestPatternMatchListener());              
+        PatternParameter pp = new PatternParameter("value", ">=", 6.0);                                 
         averagePE.getParameters().add(pp);                                           
-        for (int i = 0; i < 50; i++) {                                          
+        for (int i = 0; i < 50; i++) {                                                                                  
             TestEvent event = new TestEvent("E" + i, (double) i);                   
-            averagePE.processEvent(event);
+            averagePE.processEvent(event);                                                      
             if (i % 5 == 0) {
                 averagePE.output();                                              
             }
