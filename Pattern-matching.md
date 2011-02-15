@@ -1,5 +1,5 @@
 ## Average.
-```java            
+```java
 public class AvgPatternTest extends TestCase {
 
     public AvgPatternTest(String testName) {
@@ -20,5 +20,5 @@ public class AvgPatternTest extends TestCase {
             }
         }
     }
-}            
+}
 ```                 
