@@ -7,7 +7,7 @@ public class AvgPatternTest extends TestCase {
         super(testName);
     }
 
-    public void testThresholdAvgPE() {
+    public void testThresholdAvgPE() {                                       
         ThresholdAveragePE averagePE = new ThresholdAveragePE();
         averagePE.setDispatcher(new Dispatcher());
         averagePE.getMatchListeners().add(new TestPatternMatchListener());
