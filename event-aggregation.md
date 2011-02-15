@@ -20,6 +20,8 @@
 }
 ```
 ## Distinct Concatenation 
+       This distinct concatenation aggregation function simply concatenates a string of values separated by a separator
+       defined by you. The default separator used in this function is a comma (",").
 ```java
  public class AggregationTest extends TestCase {
 
