@@ -1,5 +1,5 @@
 **Average.**
-This is a test case for pattern matching an unbound of stream of event using an average pattern parameter.
+This is a test case for pattern matching an unbound stream of event using an average pattern parameter.
 ```java
 public class AvgPatternTest extends TestCase {                                 
 
