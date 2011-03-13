@@ -1,4 +1,4 @@
-[[project-logo-1.png|align=left|height=100px]] This is an open source event stream processing system that supports [s4.io](http://s4.io) via processing element adapter. It inherits distributed, scalable, partially fault-tolerant properties from S4 and allow developers to easily develop applications for processing continuous unbounded streams of data. This event processing project is modeled on the event processing model depicted by Opher Etzion et al. 
+[[project-logo-1.png|Event Processing Event|align=center|height=100px]] This is an open source event stream processing system that supports [s4.io](http://s4.io) via processing element adapter. It inherits distributed, scalable, partially fault-tolerant properties from S4 and allow developers to easily develop applications for processing continuous unbounded streams of data. This event processing project is modeled on the event processing model depicted by Opher Etzion et al. 
 
 ## Features Supported
  * classic event operators (e.g. conjunction, disjunction, negation etc.).
