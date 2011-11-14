@@ -1,8 +1,7 @@
 [[project-logo-1.png|align=left|height=75px]] 
-# This is an open source event stream processing system that supports other processing systems like the [s4.io](http://s4.io) via processing element adapter. It supports distributed, scalable, partially fault-tolerant properties and allow developers to easily develop applications for processing continuous unbounded streams of data. This event processing project is modeled on the event processing model, which has core base supporting below features. 
-
+# This is an open source event stream processing system that provides an engine for processing segment-oriented, temporal-oriented, state-oriented and spatial-oriented event stream. 
+## It provides support to other processing systems via processing element adapter, PE. It supports distributed, scalable, partially fault-tolerant properties and allow developers to easily develop applications for processing continuous unbounded streams of data. This event processing project is modeled on the event processing model, which has core base supporting the below features. 
 ***
-
 ## Features
  * Classic event operators (e.g. conjunction, disjunction, negation etc.).
  * Modal event operators (e.g. always, sometimes etc).
@@ -12,9 +11,7 @@
  * Enrichment, projection and translation will be supported.[FL]
  * Temporal-based grouping (e.g. fixed & sliding interval, fixed & sliding event interval, etc) will be supported.[FL]
  * Spatial-based grouping (e.g. fixed location, entity distance location and event distance location) will be supported.[FL]
- 
 ***
-
 ## Content
 * [[Overview]]
 * [[Contributors]]
