@@ -2,7 +2,7 @@
 # This is an open source event stream processing system that provides an engine for processing segment-oriented, temporal-oriented, state-oriented and spatial-oriented event stream. 
 ## It provides support to other processing systems via processing element adapter, PE. It supports distributed, scalable, partially fault-tolerant properties and allow developers to easily develop applications for processing continuous unbounded streams of data. This event processing project is modeled on the event processing model, which has core base supporting the below features. 
 ***
-## Features
+## [[Features|size-font=15pt]]
  * Classic event operators (e.g. conjunction, disjunction, negation etc.).
  * Modal event operators (e.g. always, sometimes etc).
  * Event aggregation for count, avg, sum, min, max, mode etc.
