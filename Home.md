@@ -12,6 +12,7 @@
  * Temporal-based grouping (e.g. fixed & sliding interval, fixed & sliding event interval, etc) will be supported.[FL]
  * Spatial-based grouping (e.g. fixed location, entity distance location and event distance location) will be supported.[FL]
 ***
+
 ## Content
 * [[Overview]]
 * [[Contributors]]
