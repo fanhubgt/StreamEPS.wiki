@@ -1,3 +1,4 @@
+# A quick introduction to the StreamEPS.
  ` //1: initialize the engine, decider, reciever and producer.
         IEPSDecider<IContextPartition<ISegmentContext>> decider = new SegmentDecider();
         IEPSReceiver<IContextPartition<ISegmentContext>, TestEvent> receiver = new SegmentReceiver();
