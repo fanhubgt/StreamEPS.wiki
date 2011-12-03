@@ -106,4 +106,5 @@
             for (TestEvent event : accumulator.getAccumulatedByKey(key)) {
                 System.out.println("Name:" + event.getName() + "=====Value:" + event.getValue());
             }
-        }```
+        }
+```
