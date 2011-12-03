@@ -2,7 +2,7 @@
 
 ###  A quick introduction to the StreamEPS engine processing.
 
-`java //1: initialize the engine, decider, reciever and producer.
+```java //1: initialize the engine, decider, reciever and producer.
         IEPSDecider<IContextPartition<ISegmentContext>> decider = new SegmentDecider();
         IEPSReceiver<IContextPartition<ISegmentContext>, TestEvent> receiver = new SegmentReceiver();
         IEPSEngine<IContextPartition<ISegmentContext>, TestEvent> engine = new SegmentEngine();
@@ -105,4 +105,4 @@
             for (TestEvent event : accumulator.getAccumulatedByKey(key)) {
                 System.out.println("Name:" + event.getName() + "=====Value:" + event.getValue());
             }
-        }`
+        }```
