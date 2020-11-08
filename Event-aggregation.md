@@ -1,5 +1,5 @@
 # Event Aggregation Functions
-These are just test cases from the aggregation test package in the core sub-project. You can choose to run this a main class.
+These are just test cases from the aggregation test package in the core sub-project. You can choose to run this main class.
 ## Average 
      This is an event average aggregation function for a stream on unbound data from an event processing network.
      Sample Code:
