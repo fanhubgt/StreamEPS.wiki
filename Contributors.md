@@ -1,5 +1,5 @@
-### Name------------------------------- Site ----------------------------------------- Role
-* Frank Appiah-------------------------[[https:// appiahacademy.blogspot.com]]------------------------ Founder
+### Name---------- Site ------- Role
+* Frank Appiah-----------[[https:// appiahacademy.blogspot.com]]------------Software Architect 
 
 
 
